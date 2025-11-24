@@ -1,0 +1,7 @@
+{
+  "name": "Selfie Pro",
+  "description": "An AI-powered application that transforms your selfies into professional photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
